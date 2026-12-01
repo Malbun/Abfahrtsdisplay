@@ -16,7 +16,7 @@ class PWMMotor:
   def __init__(self,pin):
     self.isPi = isRaspberryPi()
     if self.isPi:
-      self.pwm = PWMLED(pin, frequency=10)
+      self.pwm = PWMLED(pin, frequency=20)
 
   def setSpeed(self,speed):
     if self.isPi:
