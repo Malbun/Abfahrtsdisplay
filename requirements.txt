@@ -2,3 +2,5 @@ requests
 pyyaml
 xmltodict
 ttkbootstrap
+gpiozero
+lgpio
