@@ -1,6 +1,7 @@
 import ttkbootstrap as ttk
 import api
 import datetime
+from fan import PWMMotor
 
 timeLabel = None
 
@@ -105,6 +106,10 @@ def redraw(root):
 
 
 if __name__ == "__main__":
+
+  motor = PWMMotor(18)
+
+  motor.setSpeed(0.5)
 
   # Set up the tk window
   window = ttk.App(theme="pulse-dark")
