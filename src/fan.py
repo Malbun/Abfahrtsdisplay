@@ -12,6 +12,7 @@ def isRaspberryPi():
         cpuinfo = f.read()
     return re.search(r"^Model\s*:\s*Raspberry Pi", cpuinfo, flags=re.M) is not None
 
+# Class for Raspberry Pi PWM fan control
 class PWMMotor:
   def __init__(self,pin):
     self.isPi = isRaspberryPi()
