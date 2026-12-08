@@ -112,7 +112,7 @@ if __name__ == "__main__":
   motor = PWMMotor(18)
   motor.setSpeed(1)
   time.sleep(1)
-  motor.setSpeed(0.25)
+  motor.setSpeed(0.47)
 
   # Set up the tk window
   window = ttk.App(theme="pulse-dark")
